@@ -1,0 +1,9 @@
+{
+  "redeem_codes": {
+    "apiUrl": "",
+    "refreshIntervalSeconds": 3600,
+    "refreshError": "未配置兑换码服务地址",
+    "failures": 4,
+    "nextRefreshAt": "2026-10-30T00:18:30.186154+00:00"
+  }
+}

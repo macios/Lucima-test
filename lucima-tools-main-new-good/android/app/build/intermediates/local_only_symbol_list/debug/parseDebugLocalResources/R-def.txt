@@ -1,0 +1,13 @@
+R_DEF: Internal format may change without notice
+local
+mipmap ic_launcher
+mipmap ic_launcher_background
+mipmap ic_launcher_foreground
+mipmap ic_launcher_round
+string app_name
+string svc_channel_desc
+string svc_channel_name
+string svc_notif_text
+string svc_notif_title
+style Theme.LucimaTools
+xml update_file_paths

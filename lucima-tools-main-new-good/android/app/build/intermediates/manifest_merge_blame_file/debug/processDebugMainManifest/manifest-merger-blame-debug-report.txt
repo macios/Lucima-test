@@ -1,0 +1,196 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.openrubi.lucimatools.debug"
+4    android:versionCode="10333"
+5    android:versionName="1.3.4.22" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->/Users/sk/Desktop/youxi/lucima-tools-main-new-good/android/app/src/main/AndroidManifest.xml:4:5-67
+11-->/Users/sk/Desktop/youxi/lucima-tools-main-new-good/android/app/src/main/AndroidManifest.xml:4:22-64
+12    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+12-->/Users/sk/Desktop/youxi/lucima-tools-main-new-good/android/app/src/main/AndroidManifest.xml:5:5-79
+12-->/Users/sk/Desktop/youxi/lucima-tools-main-new-good/android/app/src/main/AndroidManifest.xml:5:22-76
+13    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+13-->/Users/sk/Desktop/youxi/lucima-tools-main-new-good/android/app/src/main/AndroidManifest.xml:6:5-76
+13-->/Users/sk/Desktop/youxi/lucima-tools-main-new-good/android/app/src/main/AndroidManifest.xml:6:22-73
+14    <!-- Android 8/9 写入公共 Download；Android 10+ 使用 MediaStore，不申请广泛权限。 -->
+15    <uses-permission
+15-->/Users/sk/Desktop/youxi/lucima-tools-main-new-good/android/app/src/main/AndroidManifest.xml:8:5-108
+16        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+16-->/Users/sk/Desktop/youxi/lucima-tools-main-new-good/android/app/src/main/AndroidManifest.xml:8:22-78
+17        android:maxSdkVersion="28" />
+17-->/Users/sk/Desktop/youxi/lucima-tools-main-new-good/android/app/src/main/AndroidManifest.xml:8:79-105
+18
+19    <!-- 前台服务托管后端进程（息屏/后台保活） -->
+20    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+20-->/Users/sk/Desktop/youxi/lucima-tools-main-new-good/android/app/src/main/AndroidManifest.xml:11:5-77
+20-->/Users/sk/Desktop/youxi/lucima-tools-main-new-good/android/app/src/main/AndroidManifest.xml:11:22-74
+21    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+21-->/Users/sk/Desktop/youxi/lucima-tools-main-new-good/android/app/src/main/AndroidManifest.xml:12:5-87
+21-->/Users/sk/Desktop/youxi/lucima-tools-main-new-good/android/app/src/main/AndroidManifest.xml:12:22-84
+22    <!-- 常驻通知（API 33+ 需运行时申请） -->
+23    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+23-->/Users/sk/Desktop/youxi/lucima-tools-main-new-good/android/app/src/main/AndroidManifest.xml:14:5-77
+23-->/Users/sk/Desktop/youxi/lucima-tools-main-new-good/android/app/src/main/AndroidManifest.xml:14:22-74
+24    <!-- 息屏时保持 CPU 不深睡，让调度循环准点醒 -->
+25    <uses-permission android:name="android.permission.WAKE_LOCK" />
+25-->/Users/sk/Desktop/youxi/lucima-tools-main-new-good/android/app/src/main/AndroidManifest.xml:16:5-68
+25-->/Users/sk/Desktop/youxi/lucima-tools-main-new-good/android/app/src/main/AndroidManifest.xml:16:22-65
+26    <!-- 引导用户加入电池优化白名单（Doze 豁免），否则挂机长任务仍会被掐 -->
+27    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
+27-->/Users/sk/Desktop/youxi/lucima-tools-main-new-good/android/app/src/main/AndroidManifest.xml:18:5-95
+27-->/Users/sk/Desktop/youxi/lucima-tools-main-new-good/android/app/src/main/AndroidManifest.xml:18:22-92
+28    <!-- 自助更新：下载完成后交给系统安装器覆盖当前 APK。 -->
+29    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+29-->/Users/sk/Desktop/youxi/lucima-tools-main-new-good/android/app/src/main/AndroidManifest.xml:20:5-83
+29-->/Users/sk/Desktop/youxi/lucima-tools-main-new-good/android/app/src/main/AndroidManifest.xml:20:22-80
+30
+31    <permission
+31-->[androidx.core:core:1.12.0] /Users/sk/.gradle/caches/transforms-4/766d1811c2271327c86618cf5871848e/transformed/core-1.12.0/AndroidManifest.xml:22:5-24:47
+32        android:name="com.openrubi.lucimatools.debug.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+32-->[androidx.core:core:1.12.0] /Users/sk/.gradle/caches/transforms-4/766d1811c2271327c86618cf5871848e/transformed/core-1.12.0/AndroidManifest.xml:23:9-81
+33        android:protectionLevel="signature" />
+33-->[androidx.core:core:1.12.0] /Users/sk/.gradle/caches/transforms-4/766d1811c2271327c86618cf5871848e/transformed/core-1.12.0/AndroidManifest.xml:24:9-44
+34
+35    <uses-permission android:name="com.openrubi.lucimatools.debug.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+35-->[androidx.core:core:1.12.0] /Users/sk/.gradle/caches/transforms-4/766d1811c2271327c86618cf5871848e/transformed/core-1.12.0/AndroidManifest.xml:26:5-97
+35-->[androidx.core:core:1.12.0] /Users/sk/.gradle/caches/transforms-4/766d1811c2271327c86618cf5871848e/transformed/core-1.12.0/AndroidManifest.xml:26:22-94
+36
+37    <application
+37-->/Users/sk/Desktop/youxi/lucima-tools-main-new-good/android/app/src/main/AndroidManifest.xml:22:5-57:19
+38        android:allowBackup="false"
+38-->/Users/sk/Desktop/youxi/lucima-tools-main-new-good/android/app/src/main/AndroidManifest.xml:23:9-36
+39        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+39-->[androidx.core:core:1.12.0] /Users/sk/.gradle/caches/transforms-4/766d1811c2271327c86618cf5871848e/transformed/core-1.12.0/AndroidManifest.xml:28:18-86
+40        android:debuggable="true"
+41        android:extractNativeLibs="false"
+42        android:icon="@mipmap/ic_launcher"
+42-->/Users/sk/Desktop/youxi/lucima-tools-main-new-good/android/app/src/main/AndroidManifest.xml:24:9-43
+43        android:label="@string/app_name"
+43-->/Users/sk/Desktop/youxi/lucima-tools-main-new-good/android/app/src/main/AndroidManifest.xml:26:9-41
+44        android:roundIcon="@mipmap/ic_launcher_round"
+44-->/Users/sk/Desktop/youxi/lucima-tools-main-new-good/android/app/src/main/AndroidManifest.xml:25:9-54
+45        android:supportsRtl="true"
+45-->/Users/sk/Desktop/youxi/lucima-tools-main-new-good/android/app/src/main/AndroidManifest.xml:27:9-35
+46        android:theme="@style/Theme.LucimaTools"
+46-->/Users/sk/Desktop/youxi/lucima-tools-main-new-good/android/app/src/main/AndroidManifest.xml:29:9-49
+47        android:usesCleartextTraffic="true" >
+47-->/Users/sk/Desktop/youxi/lucima-tools-main-new-good/android/app/src/main/AndroidManifest.xml:28:9-44
+48        <activity
+48-->/Users/sk/Desktop/youxi/lucima-tools-main-new-good/android/app/src/main/AndroidManifest.xml:31:9-39:20
+49            android:name="com.openrubi.lucimatools.MainActivity"
+49-->/Users/sk/Desktop/youxi/lucima-tools-main-new-good/android/app/src/main/AndroidManifest.xml:32:13-41
+50            android:configChanges="orientation|screenSize|keyboardHidden"
+50-->/Users/sk/Desktop/youxi/lucima-tools-main-new-good/android/app/src/main/AndroidManifest.xml:34:13-74
+51            android:exported="true" >
+51-->/Users/sk/Desktop/youxi/lucima-tools-main-new-good/android/app/src/main/AndroidManifest.xml:33:13-36
+52            <intent-filter>
+52-->/Users/sk/Desktop/youxi/lucima-tools-main-new-good/android/app/src/main/AndroidManifest.xml:35:13-38:29
+53                <action android:name="android.intent.action.MAIN" />
+53-->/Users/sk/Desktop/youxi/lucima-tools-main-new-good/android/app/src/main/AndroidManifest.xml:36:17-69
+53-->/Users/sk/Desktop/youxi/lucima-tools-main-new-good/android/app/src/main/AndroidManifest.xml:36:25-66
+54
+55                <category android:name="android.intent.category.LAUNCHER" />
+55-->/Users/sk/Desktop/youxi/lucima-tools-main-new-good/android/app/src/main/AndroidManifest.xml:37:17-77
+55-->/Users/sk/Desktop/youxi/lucima-tools-main-new-good/android/app/src/main/AndroidManifest.xml:37:27-74
+56            </intent-filter>
+57        </activity>
+58
+59        <!-- 前台服务：托管后端进程（HTTP server + 每账号调度线程），息屏/后台不被回收 -->
+60        <service
+60-->/Users/sk/Desktop/youxi/lucima-tools-main-new-good/android/app/src/main/AndroidManifest.xml:42:9-45:56
+61            android:name="com.openrubi.lucimatools.AutomationService"
+61-->/Users/sk/Desktop/youxi/lucima-tools-main-new-good/android/app/src/main/AndroidManifest.xml:43:13-46
+62            android:exported="false"
+62-->/Users/sk/Desktop/youxi/lucima-tools-main-new-good/android/app/src/main/AndroidManifest.xml:44:13-37
+63            android:foregroundServiceType="dataSync" />
+63-->/Users/sk/Desktop/youxi/lucima-tools-main-new-good/android/app/src/main/AndroidManifest.xml:45:13-53
+64
+65        <provider
+66            android:name="androidx.core.content.FileProvider"
+66-->/Users/sk/Desktop/youxi/lucima-tools-main-new-good/android/app/src/main/AndroidManifest.xml:48:13-62
+67            android:authorities="com.openrubi.lucimatools.debug.updates"
+67-->/Users/sk/Desktop/youxi/lucima-tools-main-new-good/android/app/src/main/AndroidManifest.xml:49:13-59
+68            android:exported="false"
+68-->/Users/sk/Desktop/youxi/lucima-tools-main-new-good/android/app/src/main/AndroidManifest.xml:50:13-37
+69            android:grantUriPermissions="true" >
+69-->/Users/sk/Desktop/youxi/lucima-tools-main-new-good/android/app/src/main/AndroidManifest.xml:51:13-47
+70            <meta-data
+70-->/Users/sk/Desktop/youxi/lucima-tools-main-new-good/android/app/src/main/AndroidManifest.xml:52:13-54:61
+71                android:name="android.support.FILE_PROVIDER_PATHS"
+71-->/Users/sk/Desktop/youxi/lucima-tools-main-new-good/android/app/src/main/AndroidManifest.xml:53:17-67
+72                android:resource="@xml/update_file_paths" />
+72-->/Users/sk/Desktop/youxi/lucima-tools-main-new-good/android/app/src/main/AndroidManifest.xml:54:17-58
+73        </provider>
+74        <provider
+74-->[androidx.emoji2:emoji2:1.2.0] /Users/sk/.gradle/caches/transforms-4/0616f7376cf6c4fdd2d70aac477922f5/transformed/emoji2-1.2.0/AndroidManifest.xml:24:9-32:20
+75            android:name="androidx.startup.InitializationProvider"
+75-->[androidx.emoji2:emoji2:1.2.0] /Users/sk/.gradle/caches/transforms-4/0616f7376cf6c4fdd2d70aac477922f5/transformed/emoji2-1.2.0/AndroidManifest.xml:25:13-67
+76            android:authorities="com.openrubi.lucimatools.debug.androidx-startup"
+76-->[androidx.emoji2:emoji2:1.2.0] /Users/sk/.gradle/caches/transforms-4/0616f7376cf6c4fdd2d70aac477922f5/transformed/emoji2-1.2.0/AndroidManifest.xml:26:13-68
+77            android:exported="false" >
+77-->[androidx.emoji2:emoji2:1.2.0] /Users/sk/.gradle/caches/transforms-4/0616f7376cf6c4fdd2d70aac477922f5/transformed/emoji2-1.2.0/AndroidManifest.xml:27:13-37
+78            <meta-data
+78-->[androidx.emoji2:emoji2:1.2.0] /Users/sk/.gradle/caches/transforms-4/0616f7376cf6c4fdd2d70aac477922f5/transformed/emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
+79                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+79-->[androidx.emoji2:emoji2:1.2.0] /Users/sk/.gradle/caches/transforms-4/0616f7376cf6c4fdd2d70aac477922f5/transformed/emoji2-1.2.0/AndroidManifest.xml:30:17-75
+80                android:value="androidx.startup" />
+80-->[androidx.emoji2:emoji2:1.2.0] /Users/sk/.gradle/caches/transforms-4/0616f7376cf6c4fdd2d70aac477922f5/transformed/emoji2-1.2.0/AndroidManifest.xml:31:17-49
+81            <meta-data
+81-->[androidx.lifecycle:lifecycle-process:2.6.1] /Users/sk/.gradle/caches/transforms-4/58c3687f189a032f35203ba9aac24244/transformed/lifecycle-process-2.6.1/AndroidManifest.xml:29:13-31:52
+82                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+82-->[androidx.lifecycle:lifecycle-process:2.6.1] /Users/sk/.gradle/caches/transforms-4/58c3687f189a032f35203ba9aac24244/transformed/lifecycle-process-2.6.1/AndroidManifest.xml:30:17-78
+83                android:value="androidx.startup" />
+83-->[androidx.lifecycle:lifecycle-process:2.6.1] /Users/sk/.gradle/caches/transforms-4/58c3687f189a032f35203ba9aac24244/transformed/lifecycle-process-2.6.1/AndroidManifest.xml:31:17-49
+84            <meta-data
+84-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/sk/.gradle/caches/transforms-4/1b4b96549d80a1e6bceaa3bcb9302a03/transformed/profileinstaller-1.3.0/AndroidManifest.xml:29:13-31:52
+85                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+85-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/sk/.gradle/caches/transforms-4/1b4b96549d80a1e6bceaa3bcb9302a03/transformed/profileinstaller-1.3.0/AndroidManifest.xml:30:17-85
+86                android:value="androidx.startup" />
+86-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/sk/.gradle/caches/transforms-4/1b4b96549d80a1e6bceaa3bcb9302a03/transformed/profileinstaller-1.3.0/AndroidManifest.xml:31:17-49
+87        </provider>
+88
+89        <receiver
+89-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/sk/.gradle/caches/transforms-4/1b4b96549d80a1e6bceaa3bcb9302a03/transformed/profileinstaller-1.3.0/AndroidManifest.xml:34:9-52:20
+90            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+90-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/sk/.gradle/caches/transforms-4/1b4b96549d80a1e6bceaa3bcb9302a03/transformed/profileinstaller-1.3.0/AndroidManifest.xml:35:13-76
+91            android:directBootAware="false"
+91-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/sk/.gradle/caches/transforms-4/1b4b96549d80a1e6bceaa3bcb9302a03/transformed/profileinstaller-1.3.0/AndroidManifest.xml:36:13-44
+92            android:enabled="true"
+92-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/sk/.gradle/caches/transforms-4/1b4b96549d80a1e6bceaa3bcb9302a03/transformed/profileinstaller-1.3.0/AndroidManifest.xml:37:13-35
+93            android:exported="true"
+93-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/sk/.gradle/caches/transforms-4/1b4b96549d80a1e6bceaa3bcb9302a03/transformed/profileinstaller-1.3.0/AndroidManifest.xml:38:13-36
+94            android:permission="android.permission.DUMP" >
+94-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/sk/.gradle/caches/transforms-4/1b4b96549d80a1e6bceaa3bcb9302a03/transformed/profileinstaller-1.3.0/AndroidManifest.xml:39:13-57
+95            <intent-filter>
+95-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/sk/.gradle/caches/transforms-4/1b4b96549d80a1e6bceaa3bcb9302a03/transformed/profileinstaller-1.3.0/AndroidManifest.xml:40:13-42:29
+96                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+96-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/sk/.gradle/caches/transforms-4/1b4b96549d80a1e6bceaa3bcb9302a03/transformed/profileinstaller-1.3.0/AndroidManifest.xml:41:17-91
+96-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/sk/.gradle/caches/transforms-4/1b4b96549d80a1e6bceaa3bcb9302a03/transformed/profileinstaller-1.3.0/AndroidManifest.xml:41:25-88
+97            </intent-filter>
+98            <intent-filter>
+98-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/sk/.gradle/caches/transforms-4/1b4b96549d80a1e6bceaa3bcb9302a03/transformed/profileinstaller-1.3.0/AndroidManifest.xml:43:13-45:29
+99                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+99-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/sk/.gradle/caches/transforms-4/1b4b96549d80a1e6bceaa3bcb9302a03/transformed/profileinstaller-1.3.0/AndroidManifest.xml:44:17-85
+99-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/sk/.gradle/caches/transforms-4/1b4b96549d80a1e6bceaa3bcb9302a03/transformed/profileinstaller-1.3.0/AndroidManifest.xml:44:25-82
+100            </intent-filter>
+101            <intent-filter>
+101-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/sk/.gradle/caches/transforms-4/1b4b96549d80a1e6bceaa3bcb9302a03/transformed/profileinstaller-1.3.0/AndroidManifest.xml:46:13-48:29
+102                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+102-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/sk/.gradle/caches/transforms-4/1b4b96549d80a1e6bceaa3bcb9302a03/transformed/profileinstaller-1.3.0/AndroidManifest.xml:47:17-88
+102-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/sk/.gradle/caches/transforms-4/1b4b96549d80a1e6bceaa3bcb9302a03/transformed/profileinstaller-1.3.0/AndroidManifest.xml:47:25-85
+103            </intent-filter>
+104            <intent-filter>
+104-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/sk/.gradle/caches/transforms-4/1b4b96549d80a1e6bceaa3bcb9302a03/transformed/profileinstaller-1.3.0/AndroidManifest.xml:49:13-51:29
+105                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+105-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/sk/.gradle/caches/transforms-4/1b4b96549d80a1e6bceaa3bcb9302a03/transformed/profileinstaller-1.3.0/AndroidManifest.xml:50:17-95
+105-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/sk/.gradle/caches/transforms-4/1b4b96549d80a1e6bceaa3bcb9302a03/transformed/profileinstaller-1.3.0/AndroidManifest.xml:50:25-92
+106            </intent-filter>
+107        </receiver>
+108    </application>
+109
+110</manifest>

@@ -1,0 +1,42 @@
+{
+    "assets": {
+        "bootstrap-native/x86_64/_struct.cpython-312.so": "c80cb4d791d9ce6d1f733b0b14a1927f9eb05ac6",
+        "bootstrap-native/x86_64/_ctypes.cpython-312.so": "139545f09c7d9a2d319bba7adbee528fda9e4ade",
+        "bootstrap-native/arm64-v8a/_sha2.cpython-312.so": "ad717c158ed56bb0b63ce5cb6e630ac46f98a693",
+        "bootstrap-native/x86_64/zlib.cpython-312.so": "896bf72c68d6373e7ff985873bf42012cdc6ff2c",
+        "bootstrap-native/arm64-v8a/math.cpython-312.so": "3f698e7a67f1af28af3561542662abfff2c7f775",
+        "bootstrap-native/x86_64/_lzma.cpython-312.so": "cf1e11dfd32d39a4ee7e3d0393bd225f904eed9f",
+        "bootstrap-native/x86_64/_random.cpython-312.so": "71bab0efaca18663a07a2f3da4bec88b0ac7e722",
+        "requirements-x86_64.imy": "b04f3ee8f5e43fa3b162981b50bb72fe1acabb33",
+        "app.imy": "24bc18ed2ea184021dba1aee82ab19e837ec307f",
+        "stdlib-common.imy": "1a33abeea9f04b3bbfdae3e91f9d322b88bc3099",
+        "bootstrap-native/x86_64/_datetime.cpython-312.so": "d05cf77c8a52040e97a6bc46db4310dbba31d692",
+        "bootstrap-native/arm64-v8a/_random.cpython-312.so": "d9e5ff46b805ae487a0ef19b08f9e587314f96a2",
+        "bootstrap-native/x86_64/math.cpython-312.so": "e713e747c745ac75522b66e7e772a4774ea00cd4",
+        "stdlib-arm64-v8a.imy": "0800d0a6b9f2cec43e3697916f53e12dda3652be",
+        "bootstrap-native/arm64-v8a/zlib.cpython-312.so": "66b86c396a9a4c0b18ad7fd6cfc06801946e37be",
+        "bootstrap-native/x86_64/_bz2.cpython-312.so": "dbeada8582abf7daa20589fc3659bfcbdc945ab7",
+        "bootstrap-native/x86_64/binascii.cpython-312.so": "bee2565464be0b10b4ff45c9fb9e959946d5d489",
+        "bootstrap-native/x86_64/java/chaquopy.so": "d66676dd642907e11e01870b866744a63a1fb541",
+        "requirements-arm64-v8a.imy": "b04f3ee8f5e43fa3b162981b50bb72fe1acabb33",
+        "bootstrap-native/arm64-v8a/_bz2.cpython-312.so": "069fb84284b6e7af81d4f8e1b6a05c37e0e4d736",
+        "bootstrap-native/arm64-v8a/java/chaquopy.so": "3b4d4db5a208bbabe930d232c14012735f3311c7",
+        "bootstrap.imy": "78f53d522e9eaf55fdf353b5041eb22ffda977ea",
+        "bootstrap-native/arm64-v8a/_struct.cpython-312.so": "2bd9cfc7a3a4ae6264993c23cbd6a1c65090e179",
+        "bootstrap-native/arm64-v8a/mmap.cpython-312.so": "4073ab92512efbb4208c93e923c9d725a0b9e6de",
+        "bootstrap-native/x86_64/_sha2.cpython-312.so": "5dee7f20ac6c5cdd9eac6d68c82ef9feedb03fad",
+        "bootstrap-native/arm64-v8a/_ctypes.cpython-312.so": "6b4fde0b6d4442006f60cec077cc0806c14633db",
+        "cacert.pem": "fec7b8c0a17c1c555fd33baee53678f31b7645ee",
+        "bootstrap-native/arm64-v8a/_datetime.cpython-312.so": "f03616b33f34fbf0c3c5a6fd49ff63df194cce13",
+        "stdlib-x86_64.imy": "7d248416a862a463f8735631bf59c98a324d2661",
+        "bootstrap-native/arm64-v8a/_lzma.cpython-312.so": "0bfecf66e1da166257c10b2a2030a1722c95ab39",
+        "bootstrap-native/arm64-v8a/binascii.cpython-312.so": "be16886b208b763df7266c479eafae27b96a9802",
+        "requirements-common.imy": "5a1126fd6299cda53f4fd2114892de6d15a93fc0",
+        "bootstrap-native/x86_64/mmap.cpython-312.so": "c5076c531601d14e11832d1957e412b30d899e5a"
+    },
+    "extract_packages": [
+        "backend",
+        "equipment"
+    ],
+    "python_version": "3.12"
+}

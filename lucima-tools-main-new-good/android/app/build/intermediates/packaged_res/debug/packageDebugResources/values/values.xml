@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">璐茜玛测试版</string>
+    <string name="svc_channel_desc">保持自动任务在息屏/后台时持续运行</string>
+    <string name="svc_channel_name">后台自动运行</string>
+    <string name="svc_notif_text">自动任务后台运行中</string>
+    <string name="svc_notif_title">璐茜玛测试版</string>
+    <style name="Theme.LucimaTools" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:statusBarColor">#0b1020</item>
+        <item name="android:navigationBarColor">#0b1020</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowBackground">#0b1020</item>
+    </style>
+</resources>
